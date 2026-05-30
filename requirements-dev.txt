@@ -1,0 +1,9 @@
+# Development-only dependencies (production installs just requirements.txt).
+ruff>=0.6
+pytest>=8
+bandit>=1.7
+pip-audit>=2.7
+
+# Local mock SMTP server for the email-sender tests (TestEmailSender).
+# If absent, those 3 tests skip gracefully instead of failing.
+aiosmtpd>=1.4,<2

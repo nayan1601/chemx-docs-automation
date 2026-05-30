@@ -1,0 +1,35 @@
+# Production Streamlit config for ChemX V9.
+# This file is read when Streamlit starts directly; the Windows PowerShell
+# wrappers under scripts/windows/ also pass --server.address explicitly so
+# the final binding is unambiguous.
+#
+# DEFAULT BINDING: 127.0.0.1 (loopback only).  The Streamlit process never
+# answers requests from outside the host.  Public access goes through the
+# reverse proxy at https://erp2.chemx.co.in.  If you genuinely need to
+# expose the app to a LAN dev machine, override with:
+#     streamlit run ... --server.address 0.0.0.0
+# But do that ONLY if a firewall blocks 8501 from the public internet.
+
+[server]
+headless = true
+address = "127.0.0.1"
+port = 8501
+# enableCORS removed — Streamlit overrides it to true when XSRF protection is enabled
+enableXsrfProtection = true
+fileWatcherType = "none"
+runOnSave = false
+maxUploadSize = 25
+
+[browser]
+gatherUsageStats = false
+serverAddress = "erp2.chemx.co.in"
+serverPort = 443
+
+[client]
+toolbarMode = "minimal"
+# Production: tracebacks must NOT leak to end users.  V9 surfaces a short
+# error reference and a [show technical details] expander only for users
+# with the "admin" role (server-side rendered, not in the response).
+# For local debugging copy .streamlit/config.dev.toml over this file
+# (or set STREAMLIT_CLIENT_SHOW_ERROR_DETAILS=true in your env).
+showErrorDetails = false

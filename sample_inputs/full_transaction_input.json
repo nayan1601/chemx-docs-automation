@@ -1,0 +1,26 @@
+{
+  "invoice_no": "GT/001030",
+  "invoice_date": "12/01/2026",
+  "invoice_date_mode": "manual",
+  "dc_date_mode": "invoice_date",
+
+  "vehicle_no": "GJ-12-BZ-6369",
+  "rst_no": "36796",
+  "gross_weight_kg": 35690,
+  "tare_weight_kg": 17590,
+  "tare_datetime": "12/01/2026 17:31",
+
+  "company_name": "GUJARAT INSECTICIDES LIMITED",
+  "party_short_name": "GIL",
+  "company_address": "PLOT NO 805/806,GIDC ESTATE,|ANKLESHWAR DIST BHARUCH-393002",
+  "company_gstin": "24AAACG8436D1ZW",
+  "company_place": "ANKLESHWAR",
+  "company_state": "GUJARAT",
+  "company_state_code": "24",
+
+  "rate_per_kg": "305",
+  "gst_percent": "18",
+  "transporter": "SHREE KARNI",
+  "customer_po_number": "1400008683 / AKZ",
+  "customer_po_date": "06/01/2026"
+}

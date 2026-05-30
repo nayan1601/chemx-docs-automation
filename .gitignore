@@ -1,0 +1,44 @@
+# --- Secrets — ABSOLUTE rule: nothing under secrets/ is ever committed ----
+# secrets/master.key is the Fernet master for TOTP encryption-at-rest.
+# secrets/auth_qr_*.png + secrets/auth_secret_*.txt are one-time
+# provisioning artifacts created by setup_auth_user.py.
+secrets/
+
+# --- Runtime SQLite ---
+*.db
+*.db-shm
+*.db-wal
+
+# --- Runtime output ---
+# Ignore generated PDFs in output/ but KEEP the .gitkeep marker and any
+# committed reference PDFs at sample_outputs/.
+output/*.pdf
+!output/.gitkeep
+
+# --- Runtime logs ---
+logs/*.log
+logs/*.jsonl
+!logs/.gitkeep
+
+# --- Python local ---
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# --- Master exports ---
+master_exports/
+
+# --- Editor / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Build / dist ---
+build/
+dist/
+*.egg-info/

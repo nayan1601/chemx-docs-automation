@@ -1,0 +1,24 @@
+# ── Core application ──────────────────────────────────────────────────────────
+PyMuPDF>=1.24,<2
+streamlit>=1.36,<2
+pydantic>=2,<3
+pandas>=2,<4
+
+# ── Auth / crypto ─────────────────────────────────────────────────────────────
+# Argon2id: OWASP top recommendation, PHC winner, memory-hard, GPU-resistant
+argon2-cffi>=23.1,<26
+
+# bcrypt: kept for transparent migration of any V9.0 bcrypt hashes
+bcrypt>=4.1,<6
+
+# cryptography >=46.0.7 fixes:
+#   CVE-2026-26007  (fixed 46.0.5)
+#   PYSEC-2026-35   (fixed 46.0.6)
+#   PYSEC-2026-36   (fixed 46.0.7)
+cryptography>=46.0.7,<49
+
+# TOTP 2FA
+pyotp>=2.9,<3
+
+# QR code provisioning
+qrcode[pil]>=8,<9

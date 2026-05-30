@@ -1,0 +1,21 @@
+# Development-only override.  COPY this over .streamlit/config.toml on dev
+# machines if you want full Streamlit tracebacks in the browser.  NEVER use
+# this on the production server — full tracebacks leak internal paths,
+# library versions, and SQL fragments.
+
+[server]
+headless = false
+address = "127.0.0.1"
+port = 8501
+enableCORS = false
+enableXsrfProtection = true
+fileWatcherType = "auto"
+runOnSave = true
+maxUploadSize = 25
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
+showErrorDetails = true

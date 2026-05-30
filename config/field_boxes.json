@@ -1,0 +1,1851 @@
+{
+  "wt": {
+    "template": "WT_TEMPLATE.pdf",
+    "output_pattern": "WT_{rst_no}_{invoice_no}.pdf",
+    "fields": [
+      {
+        "key": "rst_no",
+        "rect": [
+          200.0,
+          108.0,
+          255.0,
+          128.5
+        ],
+        "origin": [
+          203.88,
+          122.64
+        ],
+        "font": "CIDFont+F1",
+        "size": 14.973974,
+        "fill": "auto"
+      },
+      {
+        "key": "vehicle_no",
+        "rect": [
+          399.0,
+          108.0,
+          489.5,
+          123.5
+        ],
+        "origin": [
+          400.32,
+          118.68
+        ],
+        "font": "CIDFont+F1",
+        "size": 10.35795,
+        "fill": "auto"
+      },
+      {
+        "key": "supplier",
+        "rect": [
+          196.5,
+          126.0,
+          236.0,
+          140.5
+        ],
+        "origin": [
+          203.88,
+          135.72
+        ],
+        "font": "CIDFont+F3",
+        "size": 10.35795,
+        "fill": "auto"
+      },
+      {
+        "key": "material",
+        "rect": [
+          399.0,
+          126.0,
+          458.0,
+          140.5
+        ],
+        "origin": [
+          400.32,
+          135.72
+        ],
+        "font": "CIDFont+F3",
+        "size": 10.35795,
+        "fill": "auto"
+      },
+      {
+        "key": "party_short_name",
+        "rect": [
+          196.5,
+          137.8,
+          236.0,
+          152.0
+        ],
+        "origin": [
+          203.88,
+          147.48
+        ],
+        "font": "CIDFont+F3",
+        "size": 10.35795,
+        "fill": "auto"
+      },
+      {
+        "key": "source",
+        "rect": [
+          399.0,
+          137.8,
+          452.0,
+          152.0
+        ],
+        "origin": [
+          400.32,
+          147.48
+        ],
+        "font": "CIDFont+F3",
+        "size": 10.35795,
+        "fill": "auto"
+      },
+      {
+        "key": "gross_weight_kg",
+        "rect": [
+          164.5,
+          170.5,
+          199.0,
+          185.0
+        ],
+        "origin": [
+          166.08,
+          180.24
+        ],
+        "font": "CIDFont+F1",
+        "size": 10.35795,
+        "fill": "auto"
+      },
+      {
+        "key": "gross_dt_line",
+        "rect": [
+          280.0,
+          170.5,
+          471.0,
+          185.0
+        ],
+        "origin": [
+          281.37,
+          180.24
+        ],
+        "font": "CIDFont+F3",
+        "size": 10.35795,
+        "fill": "auto"
+      },
+      {
+        "key": "tare_weight_kg",
+        "rect": [
+          164.5,
+          182.2,
+          204.0,
+          196.5
+        ],
+        "origin": [
+          166.08,
+          192.0
+        ],
+        "font": "CIDFont+F1",
+        "size": 10.35795,
+        "fill": "auto"
+      },
+      {
+        "key": "tare_dt_line",
+        "rect": [
+          280.0,
+          182.2,
+          477.0,
+          196.5
+        ],
+        "origin": [
+          281.37,
+          192.0
+        ],
+        "font": "CIDFont+F3",
+        "size": 10.35795,
+        "fill": "auto"
+      },
+      {
+        "key": "net_weight_kg",
+        "rect": [
+          164.5,
+          194.0,
+          204.0,
+          208.5
+        ],
+        "origin": [
+          166.08,
+          203.76
+        ],
+        "font": "CIDFont+F1",
+        "size": 10.35795,
+        "fill": "auto"
+      },
+      {
+        "key": "net_words",
+        "rect": [
+          280.0,
+          194.0,
+          440.5,
+          209.0
+        ],
+        "origin": [
+          281.4,
+          204.48
+        ],
+        "font": "CIDFont+F1",
+        "size": 11.258625,
+        "fill": "auto"
+      },
+      {
+        "key": "charges_rs",
+        "rect": [
+          166.5,
+          228.0,
+          176.5,
+          244.0
+        ],
+        "origin": [
+          167.88,
+          239.76
+        ],
+        "font": "CIDFont+F4",
+        "size": 11.258625,
+        "fill": "auto"
+      }
+    ]
+  },
+  "dc": {
+    "template": "DC_TEMPLATE.pdf",
+    "output_pattern": "DC_{challan_no}_{invoice_no}.pdf",
+    "fields": [
+      {
+        "key": "party_line",
+        "rect": [
+          130.2,
+          181.5,
+          278.5,
+          191.8
+        ],
+        "origin": [
+          130.68,
+          189.96
+        ],
+        "font": "CIDFont+F4",
+        "size": 8.982975,
+        "fill": "auto"
+      },
+      {
+        "key": "shipping_line",
+        "rect": [
+          371.0,
+          181.5,
+          519.5,
+          191.8
+        ],
+        "origin": [
+          371.41,
+          189.96
+        ],
+        "font": "CIDFont+F4",
+        "size": 8.982975,
+        "fill": "auto"
+      },
+      {
+        "key": "addr1_bill",
+        "rect": [
+          141.2,
+          193.7,
+          263.0,
+          203.0
+        ],
+        "origin": [
+          142.2,
+          201.24
+        ],
+        "font": "CIDFont+F4",
+        "size": 8.024775,
+        "fill": "auto"
+      },
+      {
+        "key": "addr2_bill",
+        "rect": [
+          141.2,
+          202.9,
+          289.0,
+          212.4
+        ],
+        "origin": [
+          142.2,
+          210.36
+        ],
+        "font": "CIDFont+F4",
+        "size": 8.024775,
+        "fill": "auto"
+      },
+      {
+        "key": "addr1_ship",
+        "rect": [
+          348.5,
+          194.1,
+          468.8,
+          203.6
+        ],
+        "origin": [
+          349.32,
+          201.72
+        ],
+        "font": "CIDFont+F4",
+        "size": 8.024775,
+        "fill": "auto"
+      },
+      {
+        "key": "addr2_ship",
+        "rect": [
+          348.5,
+          203.8,
+          494.0,
+          213.3
+        ],
+        "origin": [
+          349.32,
+          211.32
+        ],
+        "font": "CIDFont+F4",
+        "size": 8.024775,
+        "fill": "auto"
+      },
+      {
+        "key": "party_gstin",
+        "rect": [
+          141.2,
+          213.9,
+          221.0,
+          223.6
+        ],
+        "origin": [
+          142.2,
+          221.52
+        ],
+        "font": "CIDFont+F5",
+        "size": 8.024775,
+        "fill": "auto"
+      },
+      {
+        "key": "ship_gstin",
+        "rect": [
+          348.5,
+          213.9,
+          428.0,
+          223.6
+        ],
+        "origin": [
+          349.32,
+          221.52
+        ],
+        "font": "CIDFont+F5",
+        "size": 8.024775,
+        "fill": "auto"
+      },
+      {
+        "key": "challan_no",
+        "rect": [
+          141.2,
+          225.9,
+          172.0,
+          236.6
+        ],
+        "origin": [
+          142.2,
+          234.24
+        ],
+        "font": "CIDFont+F5",
+        "size": 8.982975,
+        "fill": "auto"
+      },
+      {
+        "key": "delivery_time",
+        "rect": [
+          348.5,
+          225.9,
+          376.0,
+          236.6
+        ],
+        "origin": [
+          349.32,
+          234.24
+        ],
+        "font": "CIDFont+F5",
+        "size": 8.982975,
+        "fill": "auto"
+      },
+      {
+        "key": "invoice_date",
+        "rect": [
+          141.2,
+          246.9,
+          187.5,
+          257.8
+        ],
+        "origin": [
+          142.2,
+          255.36
+        ],
+        "font": "CIDFont+F5",
+        "size": 8.982975,
+        "fill": "auto"
+      },
+      {
+        "key": "item_name_dc",
+        "rect": [
+          151.0,
+          313.6,
+          247.0,
+          325.0
+        ],
+        "origin": [
+          152.28,
+          322.56
+        ],
+        "font": "CIDFont+F1",
+        "size": 9.6322,
+        "fill": "auto"
+      },
+      {
+        "key": "hsn_code",
+        "rect": [
+          298.0,
+          313.6,
+          345.0,
+          325.0
+        ],
+        "origin": [
+          299.16,
+          322.56
+        ],
+        "font": "CIDFont+F1",
+        "size": 9.6322,
+        "fill": "auto"
+      },
+      {
+        "key": "quantity_kg",
+        "rect": [
+          369.0,
+          313.6,
+          399.0,
+          325.0
+        ],
+        "origin": [
+          370.32,
+          322.56
+        ],
+        "font": "CIDFont+F2",
+        "size": 9.628935,
+        "fill": "auto"
+      },
+      {
+        "key": "unit",
+        "rect": [
+          474.0,
+          313.6,
+          491.0,
+          325.0
+        ],
+        "origin": [
+          475.92,
+          322.56
+        ],
+        "font": "CIDFont+F2",
+        "size": 9.628935,
+        "fill": "auto"
+      },
+      {
+        "key": "quantity_kg",
+        "rect": [
+          368.5,
+          422.2,
+          401.5,
+          433.3
+        ],
+        "origin": [
+          370.08,
+          431.28
+        ],
+        "font": "CIDFont+F2",
+        "size": 9.628935,
+        "fill": "auto"
+      },
+      {
+        "key": "unit",
+        "rect": [
+          474.0,
+          421.0,
+          492.5,
+          432.5
+        ],
+        "origin": [
+          475.56,
+          429.96
+        ],
+        "font": "CIDFont+F5",
+        "size": 9.9411,
+        "fill": "auto"
+      },
+      {
+        "key": "against_invoice_no",
+        "rect": [
+          183.5,
+          457.2,
+          235.5,
+          468.4
+        ],
+        "origin": [
+          184.42,
+          466.2
+        ],
+        "font": "CIDFont+F1",
+        "size": 9.6322,
+        "fill": "auto"
+      }
+    ]
+  },
+  "invoice": {
+    "template": "INVOICE_TEMPLATE.pdf",
+    "output_pattern": "INV_{invoice_no}.pdf",
+    "fields": [
+      {
+        "key": "invoice_no",
+        "rect": [
+          59.5,
+          114.8,
+          102.5,
+          126.4
+        ],
+        "origin": [
+          60.1,
+          124.08
+        ],
+        "font": "CIDFont+F2",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "transport_mode",
+        "rect": [
+          462.5,
+          114.0,
+          524.0,
+          126.0
+        ],
+        "origin": [
+          463.3,
+          123.24
+        ],
+        "font": "CIDFont+F2",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "transporter",
+        "rect": [
+          662.5,
+          114.0,
+          717.0,
+          126.0
+        ],
+        "origin": [
+          663.1,
+          123.24
+        ],
+        "font": "CIDFont+F2",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "invoice_date",
+        "rect": [
+          69.0,
+          127.2,
+          135.0,
+          139.3
+        ],
+        "origin": [
+          69.6,
+          136.56
+        ],
+        "font": "CIDFont+F2",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "vehicle_no_invoice",
+        "rect": [
+          461.0,
+          126.4,
+          511.0,
+          138.6
+        ],
+        "origin": [
+          461.6,
+          135.72
+        ],
+        "font": "CIDFont+F2",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "invoice_date",
+        "rect": [
+          420.0,
+          139.5,
+          468.5,
+          151.7
+        ],
+        "origin": [
+          420.6,
+          148.8
+        ],
+        "font": "CIDFont+F2",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "place",
+        "rect": [
+          639.0,
+          139.5,
+          697.0,
+          151.7
+        ],
+        "origin": [
+          639.7,
+          148.8
+        ],
+        "font": "CIDFont+F2",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "party_state_inline",
+        "rect": [
+          13.4,
+          152.8,
+          75.5,
+          165.0
+        ],
+        "origin": [
+          13.8,
+          162.12
+        ],
+        "font": "CIDFont+F2",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "party_state_code",
+        "rect": [
+          345.8,
+          152.5,
+          357.0,
+          164.7
+        ],
+        "origin": [
+          346.32,
+          161.88
+        ],
+        "font": "CIDFont+F2",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "customer_po_number",
+        "rect": [
+          485.0,
+          152.5,
+          559.0,
+          164.8
+        ],
+        "origin": [
+          485.7,
+          161.88
+        ],
+        "font": "CIDFont+F2",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "po_date",
+        "rect": [
+          648.2,
+          152.5,
+          697.0,
+          164.8
+        ],
+        "origin": [
+          648.9,
+          161.88
+        ],
+        "font": "CIDFont+F2",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "billed_name_line",
+        "rect": [
+          41.5,
+          188.2,
+          170.0,
+          200.4
+        ],
+        "origin": [
+          42.0,
+          197.52
+        ],
+        "font": "CIDFont+F2",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "shipped_name_line",
+        "rect": [
+          422.5,
+          188.2,
+          551.5,
+          200.4
+        ],
+        "origin": [
+          423.3,
+          197.52
+        ],
+        "font": "CIDFont+F2",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "address_invoice",
+        "rect": [
+          49.6,
+          200.8,
+          329.5,
+          213.0
+        ],
+        "origin": [
+          50.3,
+          210.12
+        ],
+        "font": "CIDFont+F2",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "address_invoice",
+        "rect": [
+          431.0,
+          200.8,
+          711.0,
+          213.0
+        ],
+        "origin": [
+          431.8,
+          210.12
+        ],
+        "font": "CIDFont+F2",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "party_gstin",
+        "rect": [
+          41.8,
+          225.5,
+          125.0,
+          237.8
+        ],
+        "origin": [
+          42.5,
+          234.96
+        ],
+        "font": "CIDFont+F2",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "party_gstin",
+        "rect": [
+          423.0,
+          225.5,
+          506.0,
+          237.8
+        ],
+        "origin": [
+          423.7,
+          234.96
+        ],
+        "font": "CIDFont+F2",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "party_state",
+        "rect": [
+          38.5,
+          237.8,
+          77.0,
+          250.0
+        ],
+        "origin": [
+          39.0,
+          247.2
+        ],
+        "font": "CIDFont+F2",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "party_state_code",
+        "rect": [
+          345.8,
+          237.8,
+          357.0,
+          250.0
+        ],
+        "origin": [
+          346.32,
+          247.2
+        ],
+        "font": "CIDFont+F2",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "party_state",
+        "rect": [
+          419.5,
+          237.8,
+          458.0,
+          250.0
+        ],
+        "origin": [
+          420.1,
+          247.2
+        ],
+        "font": "CIDFont+F2",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "party_state_code",
+        "rect": [
+          732.5,
+          237.8,
+          744.5,
+          250.0
+        ],
+        "origin": [
+          733.56,
+          247.2
+        ],
+        "font": "CIDFont+F2",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "item_name_invoice",
+        "rect": [
+          40.0,
+          285.3,
+          100.0,
+          297.5
+        ],
+        "origin": [
+          40.8,
+          294.72
+        ],
+        "font": "CIDFont+F3",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "hsn_code",
+        "rect": [
+          115.0,
+          285.3,
+          155.0,
+          297.5
+        ],
+        "origin": [
+          115.75,
+          294.72
+        ],
+        "font": "CIDFont+F3",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "unit",
+        "rect": [
+          171.4,
+          285.3,
+          182.5,
+          297.5
+        ],
+        "origin": [
+          171.9,
+          294.72
+        ],
+        "font": "CIDFont+F3",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "quantity_kg",
+        "rect": [
+          205.8,
+          285.3,
+          231.0,
+          297.5
+        ],
+        "origin": [
+          206.28,
+          294.72
+        ],
+        "font": "CIDFont+F3",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "rate_per_kg",
+        "rect": [
+          244.0,
+          285.3,
+          260.0,
+          297.5
+        ],
+        "origin": [
+          244.56,
+          294.72
+        ],
+        "font": "CIDFont+F3",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "taxable_indian",
+        "rect": [
+          303.2,
+          285.3,
+          362.0,
+          297.5
+        ],
+        "origin": [
+          303.72,
+          294.72
+        ],
+        "font": "CIDFont+F3",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "taxable_plain",
+        "rect": [
+          395.8,
+          285.3,
+          443.0,
+          297.5
+        ],
+        "origin": [
+          396.28,
+          294.72
+        ],
+        "font": "CIDFont+F3",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "cgst_rate",
+        "rect": [
+          461.2,
+          285.3,
+          467.3,
+          297.5
+        ],
+        "origin": [
+          461.7,
+          294.72
+        ],
+        "font": "CIDFont+F3",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "cgst_amount",
+        "rect": [
+          470.8,
+          285.3,
+          513.0,
+          297.5
+        ],
+        "origin": [
+          471.24,
+          294.72
+        ],
+        "font": "CIDFont+F3",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "sgst_rate",
+        "rect": [
+          532.0,
+          285.3,
+          538.0,
+          297.5
+        ],
+        "origin": [
+          532.39,
+          294.72
+        ],
+        "font": "CIDFont+F3",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "sgst_amount",
+        "rect": [
+          542.2,
+          285.3,
+          585.0,
+          297.5
+        ],
+        "origin": [
+          542.8,
+          294.72
+        ],
+        "font": "CIDFont+F3",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "grand_total_indian",
+        "rect": [
+          692.5,
+          285.3,
+          752.0,
+          297.5
+        ],
+        "origin": [
+          693.15,
+          294.72
+        ],
+        "font": "CIDFont+F3",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "total_qty",
+        "rect": [
+          205.5,
+          329.6,
+          231.0,
+          341.8
+        ],
+        "origin": [
+          206.16,
+          339.0
+        ],
+        "font": "CIDFont+F3",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "taxable_indian",
+        "rect": [
+          303.2,
+          329.0,
+          362.0,
+          341.5
+        ],
+        "origin": [
+          303.72,
+          338.52
+        ],
+        "font": "CIDFont+F3",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "taxable_plain",
+        "rect": [
+          396.0,
+          329.6,
+          443.0,
+          341.8
+        ],
+        "origin": [
+          396.5,
+          339.0
+        ],
+        "font": "CIDFont+F3",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "cgst_amount",
+        "rect": [
+          470.8,
+          329.0,
+          513.0,
+          341.5
+        ],
+        "origin": [
+          471.24,
+          338.52
+        ],
+        "font": "CIDFont+F3",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "sgst_amount",
+        "rect": [
+          542.2,
+          329.6,
+          585.0,
+          341.8
+        ],
+        "origin": [
+          542.69,
+          339.0
+        ],
+        "font": "CIDFont+F3",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "igst_amount_plain",
+        "rect": [
+          627.2,
+          329.0,
+          645.5,
+          341.5
+        ],
+        "origin": [
+          627.9,
+          338.52
+        ],
+        "font": "CIDFont+F3",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "grand_total_indian",
+        "rect": [
+          679.0,
+          326.4,
+          765.0,
+          344.0
+        ],
+        "origin": [
+          679.92,
+          339.96
+        ],
+        "font": "CIDFont+F2",
+        "size": 13.826176,
+        "fill": "auto"
+      },
+      {
+        "key": "amount_words",
+        "rect": [
+          72.5,
+          365.8,
+          384.5,
+          381.5
+        ],
+        "origin": [
+          73.2,
+          377.76
+        ],
+        "font": "CIDFont+F2",
+        "size": 12.0228,
+        "fill": "auto"
+      },
+      {
+        "key": "taxable_indian",
+        "rect": [
+          692.5,
+          348.0,
+          752.0,
+          360.5
+        ],
+        "origin": [
+          693.12,
+          357.48
+        ],
+        "font": "CIDFont+F3",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "cgst_amount",
+        "rect": [
+          700.8,
+          361.3,
+          743.0,
+          373.8
+        ],
+        "origin": [
+          701.4,
+          370.8
+        ],
+        "font": "CIDFont+F3",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "sgst_amount",
+        "rect": [
+          700.8,
+          373.5,
+          743.0,
+          386.0
+        ],
+        "origin": [
+          701.4,
+          383.04
+        ],
+        "font": "CIDFont+F3",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "igst_amount_indian",
+        "rect": [
+          709.2,
+          386.6,
+          735.0,
+          399.0
+        ],
+        "origin": [
+          709.92,
+          396.12
+        ],
+        "font": "CIDFont+F3",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "tax_total_indian",
+        "rect": [
+          695.0,
+          399.2,
+          749.0,
+          411.5
+        ],
+        "origin": [
+          695.52,
+          408.6
+        ],
+        "font": "CIDFont+F3",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "round_off_indian",
+        "rect": [
+          631.5,
+          412.0,
+          657.0,
+          424.5
+        ],
+        "origin": [
+          631.92,
+          421.68
+        ],
+        "font": "CIDFont+F2",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "grand_total_indian",
+        "rect": [
+          692.5,
+          412.0,
+          752.0,
+          424.5
+        ],
+        "origin": [
+          693.12,
+          421.68
+        ],
+        "font": "CIDFont+F3",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "payment_received",
+        "rect": [
+          115.0,
+          400.0,
+          133.5,
+          412.4
+        ],
+        "origin": [
+          115.68,
+          409.56
+        ],
+        "font": "CIDFont+F3",
+        "size": 9.498,
+        "fill": "auto"
+      },
+      {
+        "key": "balance_payment",
+        "rect": [
+          115.0,
+          412.5,
+          167.0,
+          424.8
+        ],
+        "origin": [
+          115.68,
+          422.04
+        ],
+        "font": "CIDFont+F2",
+        "size": 9.498,
+        "fill": "auto"
+      }
+    ]
+  },
+  "coa": {
+    "template": "COA_TEMPLATE.pdf",
+    "output_pattern": "COA_{invoice_no}.pdf",
+    "fields": [
+      {
+        "key": "coa_date_day",
+        "rect": [
+          388.0,
+          198.5,
+          416.0,
+          217.5
+        ],
+        "origin": [
+          389.28,
+          211.68
+        ],
+        "font": "CIDFont+F2",
+        "size": 13.1733,
+        "fill": "auto"
+      },
+      {
+        "key": "coa_date_suffix",
+        "rect": [
+          404.0,
+          199.5,
+          417.0,
+          212.0
+        ],
+        "origin": [
+          405.12,
+          207.96
+        ],
+        "font": "CIDFont+F2",
+        "size": 8.4445,
+        "fill": "auto"
+      },
+      {
+        "key": "coa_date_month_year",
+        "rect": [
+          414.0,
+          198.5,
+          527.0,
+          217.5
+        ],
+        "origin": [
+          415.2,
+          211.68
+        ],
+        "font": "CIDFont+F2",
+        "size": 13.1733,
+        "fill": "auto"
+      },
+      {
+        "key": "mfg_date",
+        "rect": [
+          176.5,
+          278.5,
+          266.0,
+          296.0
+        ],
+        "origin": [
+          177.7,
+          290.88
+        ],
+        "font": "CIDFont+F2",
+        "size": 13.1733,
+        "fill": "auto"
+      },
+      {
+        "key": "batch_no",
+        "rect": [
+          432.0,
+          278.5,
+          514.0,
+          296.0
+        ],
+        "origin": [
+          433.0,
+          290.88
+        ],
+        "font": "CIDFont+F2",
+        "size": 13.1733,
+        "fill": "auto"
+      },
+      {
+        "key": "party_name",
+        "rect": [
+          210.5,
+          308.5,
+          451.0,
+          326.0
+        ],
+        "origin": [
+          211.9,
+          320.76
+        ],
+        "font": "CIDFont+F2",
+        "size": 13.1733,
+        "fill": "auto"
+      },
+      {
+        "key": "invoice_date",
+        "rect": [
+          199.0,
+          323.5,
+          292.0,
+          341.0
+        ],
+        "origin": [
+          200.0,
+          335.64
+        ],
+        "font": "CIDFont+F2",
+        "size": 13.1733,
+        "fill": "auto"
+      },
+      {
+        "key": "invoice_no",
+        "rect": [
+          178.5,
+          338.5,
+          254.0,
+          356.0
+        ],
+        "origin": [
+          180.3,
+          350.52
+        ],
+        "font": "CIDFont+F2",
+        "size": 13.1733,
+        "fill": "auto"
+      },
+      {
+        "key": "relative_density_result",
+        "rect": [
+          300.5,
+          434.5,
+          351.0,
+          452.0
+        ],
+        "origin": [
+          302.13,
+          446.52
+        ],
+        "font": "CIDFont+F2",
+        "size": 13.1733,
+        "fill": "auto"
+      },
+      {
+        "key": "relative_density_spec",
+        "rect": [
+          428.5,
+          434.5,
+          479.0,
+          452.0
+        ],
+        "origin": [
+          430.17,
+          446.52
+        ],
+        "font": "CIDFont+F2",
+        "size": 13.1733,
+        "fill": "auto"
+      },
+      {
+        "key": "bromine_result",
+        "rect": [
+          300.5,
+          457.5,
+          359.0,
+          475.0
+        ],
+        "origin": [
+          302.02,
+          469.56
+        ],
+        "font": "CIDFont+F2",
+        "size": 13.1733,
+        "fill": "auto"
+      },
+      {
+        "key": "bromine_spec",
+        "rect": [
+          428.5,
+          457.5,
+          496.0,
+          475.0
+        ],
+        "origin": [
+          430.07,
+          469.56
+        ],
+        "font": "CIDFont+F2",
+        "size": 13.1733,
+        "fill": "auto"
+      },
+      {
+        "key": "chlorine_result",
+        "rect": [
+          300.5,
+          481.0,
+          359.0,
+          499.0
+        ],
+        "origin": [
+          302.02,
+          493.32
+        ],
+        "font": "CIDFont+F2",
+        "size": 13.1733,
+        "fill": "auto"
+      },
+      {
+        "key": "chlorine_spec",
+        "rect": [
+          428.5,
+          481.0,
+          496.0,
+          499.0
+        ],
+        "origin": [
+          429.94,
+          493.32
+        ],
+        "font": "CIDFont+F2",
+        "size": 13.1733,
+        "fill": "auto"
+      },
+      {
+        "key": "iodine_result",
+        "rect": [
+          300.5,
+          504.7,
+          359.0,
+          522.5
+        ],
+        "origin": [
+          302.02,
+          516.96
+        ],
+        "font": "CIDFont+F2",
+        "size": 13.1733,
+        "fill": "auto"
+      },
+      {
+        "key": "iodine_spec",
+        "rect": [
+          428.5,
+          504.7,
+          488.0,
+          522.5
+        ],
+        "origin": [
+          430.07,
+          516.96
+        ],
+        "font": "CIDFont+F2",
+        "size": 13.1733,
+        "fill": "auto"
+      },
+      {
+        "key": "nvm_result",
+        "rect": [
+          300.5,
+          527.8,
+          359.0,
+          545.5
+        ],
+        "origin": [
+          301.9,
+          540.0
+        ],
+        "font": "CIDFont+F2",
+        "size": 13.1733,
+        "fill": "auto"
+      },
+      {
+        "key": "nvm_spec",
+        "rect": [
+          428.5,
+          527.8,
+          504.0,
+          545.5
+        ],
+        "origin": [
+          430.2,
+          540.12
+        ],
+        "font": "CIDFont+F2",
+        "size": 13.1733,
+        "fill": "auto"
+      },
+      {
+        "key": "sulphate_result",
+        "rect": [
+          300.5,
+          551.0,
+          359.0,
+          569.0
+        ],
+        "origin": [
+          302.02,
+          563.28
+        ],
+        "font": "CIDFont+F2",
+        "size": 13.1733,
+        "fill": "auto"
+      },
+      {
+        "key": "sulphate_spec",
+        "rect": [
+          428.5,
+          551.0,
+          488.0,
+          569.0
+        ],
+        "origin": [
+          430.07,
+          563.28
+        ],
+        "font": "CIDFont+F2",
+        "size": 13.1733,
+        "fill": "auto"
+      },
+      {
+        "key": "moisture_result",
+        "rect": [
+          300.5,
+          574.5,
+          359.0,
+          592.5
+        ],
+        "origin": [
+          302.02,
+          586.8
+        ],
+        "font": "CIDFont+F2",
+        "size": 13.1733,
+        "fill": "auto"
+      },
+      {
+        "key": "moisture_spec",
+        "rect": [
+          428.5,
+          574.5,
+          496.0,
+          592.5
+        ],
+        "origin": [
+          430.07,
+          586.8
+        ],
+        "font": "CIDFont+F2",
+        "size": 13.1733,
+        "fill": "auto"
+      },
+      {
+        "key": "iron_result",
+        "rect": [
+          300.5,
+          598.0,
+          351.0,
+          616.5
+        ],
+        "origin": [
+          302.02,
+          610.44
+        ],
+        "font": "CIDFont+F2",
+        "size": 13.1733,
+        "fill": "auto"
+      },
+      {
+        "key": "iron_spec",
+        "rect": [
+          428.5,
+          598.0,
+          496.0,
+          616.5
+        ],
+        "origin": [
+          429.94,
+          610.44
+        ],
+        "font": "CIDFont+F2",
+        "size": 13.1733,
+        "fill": "auto"
+      }
+    ]
+  },
+  "checklist": {
+    "template": "CHECKLIST_TEMPLATE.pdf",
+    "fields": [
+      {
+        "key": "invoice_no",
+        "rect": [
+          128,
+          98,
+          276,
+          116
+        ],
+        "size": 10
+      },
+      {
+        "key": "invoice_date",
+        "rect": [
+          422,
+          98,
+          570,
+          116
+        ],
+        "size": 10
+      },
+      {
+        "key": "challan_no",
+        "rect": [
+          128,
+          134,
+          276,
+          152
+        ],
+        "size": 10
+      },
+      {
+        "key": "dc_date",
+        "rect": [
+          422,
+          134,
+          570,
+          152
+        ],
+        "size": 10
+      },
+      {
+        "key": "party_name",
+        "rect": [
+          128,
+          170,
+          570,
+          190
+        ],
+        "size": 9
+      },
+      {
+        "key": "party_gstin",
+        "rect": [
+          128,
+          208,
+          276,
+          226
+        ],
+        "size": 10
+      },
+      {
+        "key": "place",
+        "rect": [
+          422,
+          208,
+          570,
+          226
+        ],
+        "size": 10
+      },
+      {
+        "key": "vehicle_no_invoice",
+        "rect": [
+          128,
+          244,
+          276,
+          262
+        ],
+        "size": 10
+      },
+      {
+        "key": "transporter",
+        "rect": [
+          422,
+          244,
+          570,
+          262
+        ],
+        "size": 9
+      },
+      {
+        "key": "customer_po_number",
+        "rect": [
+          128,
+          280,
+          276,
+          298
+        ],
+        "size": 9
+      },
+      {
+        "key": "po_date",
+        "rect": [
+          422,
+          280,
+          570,
+          298
+        ],
+        "size": 10
+      },
+      {
+        "key": "item_name_invoice",
+        "rect": [
+          128,
+          316,
+          276,
+          334
+        ],
+        "size": 10
+      },
+      {
+        "key": "hsn_code",
+        "rect": [
+          422,
+          316,
+          570,
+          334
+        ],
+        "size": 10
+      },
+      {
+        "key": "net_weight_kg",
+        "rect": [
+          128,
+          352,
+          276,
+          370
+        ],
+        "size": 10
+      }
+    ]
+  }
+}
